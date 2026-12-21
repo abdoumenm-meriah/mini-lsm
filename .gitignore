@@ -1,0 +1,13 @@
+.env
+.env.*
+.venv/
+*.egg-info/
+__pycache__/
+.*_cache/
+.coverage
+build/
+target/
+data/
+results/
+*.log
+*.exe
