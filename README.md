@@ -68,3 +68,7 @@ Size-tiered compaction can rewrite fewer bytes than leveling, but has more overl
 Scans use a heap merge after loading matching blocks into memory. Compaction also materializes its inputs. Tombstones remain, orphan files may survive a crash, and the manifest assumes intact metadata. Reopen after any I/O error. Linux directory sync and rename behavior are required. The implementation borrows the design from the [original LSM paper](https://dsf.berkeley.edu/cs286/papers/lsm-acta1996.pdf).
 
 See [design notes and review questions](docs/review.md). Code is available under the [MIT license](LICENSE).
+
+## Scholarship acknowledgment
+
+My master’s studies in Computer Science at Université Sorbonne Paris Nord are supported by an excellence scholarship from the [EUR Paris Nord Graduate School in Mathematics and Computer Science](https://eur.univ-paris13.fr/) (PNGS-M&CS). The French government supports the programme under [ANR-18-EURE-0024](https://anr.fr/ProjetIA-18-EURE-0024).
